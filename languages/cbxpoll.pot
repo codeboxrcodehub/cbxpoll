@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-29 06:50+0000\n"
+"POT-Creation-Date: 2026-12-27 17:56+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -21,14 +21,14 @@ msgid "%s does not exist."
 msgstr ""
 
 #. %s: product description url
-#: includes/CBXPollAdmin.php:1663
+#: includes/CBXPollAdmin.php:1659
 #, php-format
 msgid ""
 "<a target=\"_blank\" href=\"%s\">CBX Poll Pro Addon</a> has extended "
 "features, settings, widgets and shortcodes. try it  - Codeboxr Team"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1606
+#: includes/CBXPollAdmin.php:1602
 msgid ""
 "<strong>CBX Poll Pro Addon</strong> has been deactivated as it's not "
 "compatible with core plugin <strong>CBX Poll</strong> current installed "
@@ -36,7 +36,7 @@ msgid ""
 msgstr ""
 
 #. translators:translators: 1. Plugin latest version 2. Plugin latest version
-#: includes/CBXPollAdmin.php:2111
+#: includes/CBXPollAdmin.php:2265
 #, php-format
 msgid ""
 "<strong>Note:</strong> CBX Poll Pro Addon is custom plugin. <strong "
@@ -45,7 +45,7 @@ msgid ""
 "%2$s or later.</strong>"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1154
+#: includes/CBXPollAdmin.php:1150
 msgid ""
 "[<strong>Note : </strong>  <span>Please select different color for each "
 "field.]</span>"
@@ -59,40 +59,40 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1032 includes/CBXPollAdmin.php:1041
+#: includes/CBXPollAdmin.php:1028 includes/CBXPollAdmin.php:1037
 msgid "Active"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1208
+#: includes/CBXPollAdmin.php:1204
 msgid "Add Answer"
 msgstr ""
 
-#: includes/PollSettings.php:988 includes/Helpers/PollHelper.php:245
+#: includes/PollSettings.php:988 includes/Helpers/PollHelper.php:238
 msgid "Add New"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:298
+#: includes/Helpers/PollHelper.php:291
 msgid "Add New Category"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:244
+#: includes/Helpers/PollHelper.php:237
 msgctxt "Add New on Toolbar"
 msgid "Poll"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:246
+#: includes/Helpers/PollHelper.php:239
 msgid "Add New Poll"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:343
+#: includes/Helpers/PollHelper.php:336
 msgid "Add New Tag"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:303
+#: includes/Helpers/PollHelper.php:296
 msgid "Add or remove Categories"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:348
+#: includes/Helpers/PollHelper.php:341
 msgid "Add or remove Tags"
 msgstr ""
 
@@ -100,25 +100,25 @@ msgstr ""
 msgid "Additional content"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:243
+#: includes/Helpers/PollHelper.php:236
 msgctxt "Admin Menu text"
 msgid "Polls"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:294
+#: includes/Helpers/PollHelper.php:287
 msgid "All Categories"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:250
+#: includes/Helpers/PollHelper.php:243
 msgid "All Polls"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:339
+#: includes/Helpers/PollHelper.php:332
 msgid "All Tags"
 msgstr ""
 
 #. Answer Index
-#: includes/CBXPollAdmin.php:1527
+#: includes/CBXPollAdmin.php:1523
 msgid "Answer %d"
 msgstr ""
 
@@ -126,29 +126,30 @@ msgstr ""
 msgid "Answer Display Format"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1775
+#: includes/CBXPollAdmin.php:1773 includes/CBXPollAdmin.php:1892
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:150
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:135
-#: includes/Widgets/Classic/Single/views/admin.php:57
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:57
 msgid "Answer Format"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:687 includes/Helpers/PollHelper.php:704
+#: includes/Helpers/PollHelper.php:718 includes/Helpers/PollHelper.php:734
 msgid "Approved"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2373
+#: includes/Helpers/PollHelper.php:2370
 msgid "Are you sure to remove all steps?"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2372
+#: includes/Helpers/PollHelper.php:2369
 msgid "Are you sure to remove this step?"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2368 includes/Helpers/PollHelper.php:2376
+#: includes/Helpers/PollHelper.php:2365 includes/Helpers/PollHelper.php:2373
 msgid "Are you sure?"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2402
+#: includes/Helpers/PollHelper.php:2399
 msgid "Attention"
 msgstr ""
 
@@ -174,27 +175,27 @@ msgstr ""
 msgid "Buddypress"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:640 includes/Helpers/PollHelper.php:1766
+#: includes/CBXPollAdmin.php:640 includes/Helpers/PollHelper.php:1774
 msgid "Can user vote multiple option"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2386 includes/Helpers/PollHelper.php:2407
+#: includes/Helpers/PollHelper.php:2383 includes/Helpers/PollHelper.php:2404
 msgid "Cancel"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2391
+#: includes/Helpers/PollHelper.php:2388
 msgid "cancel and close"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:293
+#: includes/Helpers/PollHelper.php:286
 msgid "Categories"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:309
+#: includes/Helpers/PollHelper.php:302
 msgid "Categories list"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:310
+#: includes/Helpers/PollHelper.php:303
 msgid "Categories list navigation"
 msgstr ""
 
@@ -202,11 +203,12 @@ msgstr ""
 msgid "Category Slug"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1875
+#: includes/CBXPollAdmin.php:2029
 msgid "CBX Blocks"
 msgstr ""
 
-#. Name of the plugin
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:147
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:131
 msgid "CBX Poll"
 msgstr ""
 
@@ -214,11 +216,27 @@ msgstr ""
 msgid "CBX Poll - Helps & Updates"
 msgstr ""
 
-#: includes/Widgets/Classic/Single/CBXPollSingleClassicWidget.php:42
+#: templates/admin/support.php:29
+msgid "CBX Poll - Poll & Voting System: Support & Docs"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:1762
+msgid "CBX Poll Display Block"
+msgstr ""
+
+#: includes/Widgets/Classic/SinglePoll/CBXPollSingleClassicWidget.php:41
 msgid "CBX Poll Display Widget"
 msgstr ""
 
-#: templates/admin/support.php:176
+#: includes/CBXPollAdmin.php:1883
+msgid "CBX Poll Listing Block"
+msgstr ""
+
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:144
+msgid "CBX Poll listing display"
+msgstr ""
+
+#: templates/admin/support.php:174
 msgid "CBX Poll Plugin Details"
 msgstr ""
 
@@ -227,44 +245,56 @@ msgid "CBX Poll Plugin Information"
 msgstr ""
 
 #. PHP version
-#: cbxpoll.php:118
+#: cbxpoll.php:117
 #, php-format
 msgid "CBX Poll plugin requires PHP %s or higher!"
 msgstr ""
 
 #. WordPress version
-#: cbxpoll.php:109
+#: cbxpoll.php:108
 #, php-format
 msgid "CBX Poll plugin requires WordPress %s or higher!"
 msgstr ""
 
 #. PHP Version
-#: includes/CBXPoll.php:330
+#: includes/CBXPoll.php:339
 #, php-format
 msgid "CBX Poll requires at least PHP %s. Please upgrade PHP to run CBX Poll."
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1764
-msgid "CBX Poll Single Block"
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:128
+msgid "CBX Poll single poll display"
 msgstr ""
 
-#: includes/Widgets/Classic/Single/CBXPollSingleClassicWidget.php:81
+#: includes/Widgets/Classic/SinglePoll/CBXPollSingleClassicWidget.php:80
 msgid "CBX Poll Single Widget"
+msgstr ""
+
+#. Name of the plugin
+msgid "CBX Poll – Poll & Voting System"
 msgstr ""
 
 #: includes/CBXPollAdmin.php:920 templates/admin/email_manager.php:32
 msgid "CBX Poll: Email Manager"
 msgstr ""
 
-#: templates/admin/support.php:29
-msgid "CBX Poll: Support & Docs"
+#: includes/CBXPollAdmin.php:1887
+msgid "CBXPoll Listing Block Settings"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1768
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:37
+msgid "CBXPoll Listing Widget"
+msgstr ""
+
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:84
+msgid "CBXPoll Listing Widget Setting"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:1766
 msgid "CBXPoll Single Block Settings"
 msgstr ""
 
-#: includes/Widgets/Classic/Single/CBXPollSingleClassicWidget.php:145
+#: includes/Widgets/Classic/SinglePoll/CBXPollSingleClassicWidget.php:144
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:35
 msgid "CBXPoll Single Widget"
 msgstr ""
@@ -273,17 +303,17 @@ msgstr ""
 msgid "CBXPoll Single Widget Setting"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2366
+#: includes/Helpers/PollHelper.php:2363
 msgctxt "cbxpoll-dialog"
 msgid "Cancel"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2367
+#: includes/Helpers/PollHelper.php:2364
 msgctxt "cbxpoll-dialog"
 msgid "Delete"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2365
+#: includes/Helpers/PollHelper.php:2362
 msgctxt "cbxpoll-dialog"
 msgid "Ok"
 msgstr ""
@@ -300,22 +330,25 @@ msgstr ""
 msgid "Changelog of Core Plugin"
 msgstr ""
 
-#: templates/admin/support.php:115
+#: templates/admin/support.php:121
 msgid "Changelog of Pro Addon"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1771
+#: includes/CBXPollAdmin.php:1769 includes/CBXPollAdmin.php:1888
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:123
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:108
-#: includes/Widgets/Classic/Single/views/admin.php:29
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:117
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:89
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:29
 msgid "Chart Type"
 msgstr ""
 
-#: includes/PollSettings.php:512 includes/Helpers/PollHelper.php:2235
+#: includes/PollSettings.php:512 includes/Helpers/PollHelper.php:2234
 msgid "Check All"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1254 includes/PollSettings.php:851
-#: includes/Helpers/PollHelper.php:1802
+#: includes/CBXPollAdmin.php:1250 includes/PollSettings.php:851
+#: includes/Helpers/PollHelper.php:1810
 msgid "Choose Color"
 msgstr ""
 
@@ -323,7 +356,7 @@ msgstr ""
 msgid "Choose File"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:304 includes/Helpers/PollHelper.php:349
+#: includes/Helpers/PollHelper.php:297 includes/Helpers/PollHelper.php:342
 msgid "Choose from the most used"
 msgstr ""
 
@@ -331,15 +364,15 @@ msgstr ""
 msgid "Choose which format of email to send."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2539
+#: includes/Helpers/PollHelper.php:2532
 msgid "Clean Template"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2387
+#: includes/Helpers/PollHelper.php:2384
 msgid "Clear"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2392
+#: includes/Helpers/PollHelper.php:2389
 msgid "clear and close"
 msgstr ""
 
@@ -347,11 +380,11 @@ msgstr ""
 msgid "Clear Permalinks"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1376
+#: includes/CBXPollAdmin.php:1372
 msgid "Click to clipboard"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1378 includes/Helpers/PollHelper.php:2357
+#: includes/CBXPollAdmin.php:1374 includes/Helpers/PollHelper.php:2354
 msgid "Click to copy"
 msgstr ""
 
@@ -368,31 +401,31 @@ msgstr ""
 msgid "codeboxr"
 msgstr ""
 
-#: templates/admin/dashboard.php:263 templates/admin/support.php:324
+#: templates/admin/dashboard.php:263 templates/admin/support.php:322
 msgid "Codeboxr News Updates"
 msgstr ""
 
-#: includes/CBXPollPublic.php:921
+#: includes/CBXPollPublic.php:913
 msgid "Codeboxr Widgets"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2393
+#: includes/Helpers/PollHelper.php:2390
 msgid "color input field"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2381
+#: includes/Helpers/PollHelper.php:2378
 msgid "color picker dialog"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2394
+#: includes/Helpers/PollHelper.php:2391
 msgid "color selection area"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2383
+#: includes/Helpers/PollHelper.php:2380
 msgid "color swatch"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2405
+#: includes/Helpers/PollHelper.php:2402
 msgid "Confirmation"
 msgstr ""
 
@@ -404,20 +437,24 @@ msgstr ""
 msgid "Cookie Expiration Days"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2356
+#: includes/Helpers/PollHelper.php:2353
 msgid "Copied"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2358
+#: includes/Helpers/PollHelper.php:2355
 msgid "Copied to clipboard"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2355
+#: includes/Helpers/PollHelper.php:2352
 msgid "Copy"
 msgstr ""
 
-#: templates/admin/support.php:204
+#: templates/admin/support.php:202
 msgid "Core Plugin Support"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:2342
+msgid "Create New poll"
 msgstr ""
 
 #: includes/CBXPollAdmin.php:995
@@ -440,7 +477,11 @@ msgstr ""
 msgid "Disabled"
 msgstr ""
 
-#: includes/Widgets/Classic/Single/CBXPollSingleClassicWidget.php:45
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:94
+msgid "Display polls from any user id"
+msgstr ""
+
+#: includes/Widgets/Classic/SinglePoll/CBXPollSingleClassicWidget.php:44
 msgid "Displays single poll from CBX Poll"
 msgstr ""
 
@@ -450,15 +491,15 @@ msgid ""
 "guest-login-trigger\" href=\"#\">please login</a>"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1569 includes/CBXPollAdmin.php:1570
+#: includes/CBXPollAdmin.php:1565 includes/CBXPollAdmin.php:1566
 msgid "Documentation"
 msgstr ""
 
-#: templates/admin/support.php:186
+#: templates/admin/support.php:184
 msgid "Documentation & User Guide"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2128
+#: includes/Helpers/PollHelper.php:2131
 msgid "Don't show login form, show default login url"
 msgstr ""
 
@@ -466,7 +507,7 @@ msgstr ""
 msgid "Draft"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1818
+#: includes/Helpers/PollHelper.php:1826
 msgid "Drag and Drop to reorder poll answers"
 msgstr ""
 
@@ -474,7 +515,7 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:299
+#: includes/Helpers/PollHelper.php:292
 msgid "Edit Category"
 msgstr ""
 
@@ -482,11 +523,11 @@ msgstr ""
 msgid "Edit notifications"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:248
+#: includes/Helpers/PollHelper.php:241
 msgid "Edit Poll"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:344
+#: includes/Helpers/PollHelper.php:337
 msgid "Edit Tag"
 msgstr ""
 
@@ -545,7 +586,7 @@ msgstr ""
 msgid "Enable Category"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:639 includes/Helpers/PollHelper.php:1765
+#: includes/CBXPollAdmin.php:639 includes/Helpers/PollHelper.php:1773
 msgid "Enable Multi Choice"
 msgstr ""
 
@@ -574,24 +615,24 @@ msgstr ""
 msgid "Enabled"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:994 includes/Helpers/PollHelper.php:1688
+#: includes/CBXPollAdmin.php:994 includes/Helpers/PollHelper.php:1697
 msgid "End Date"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2403
+#: includes/Helpers/PollHelper.php:2400
 msgid "Error"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1433
+#: includes/CBXPollAdmin.php:1429
 msgid "Error: Answer Color repeat error"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:992 includes/CBXPollAdmin.php:1044
+#: includes/CBXPollAdmin.php:992 includes/CBXPollAdmin.php:1040
 msgid "Expired"
 msgstr ""
 
 #. 1: Plugin setting url 2. Plugin Documentation url
-#: includes/CBXPollAdmin.php:1624 includes/CBXPollAdmin.php:1644
+#: includes/CBXPollAdmin.php:1620 includes/CBXPollAdmin.php:1640
 #, php-format
 msgid ""
 "Explore <a href=\"%1$s\" target=\"_blank\">Plugin Setting</a> | <a "
@@ -602,11 +643,11 @@ msgstr ""
 msgid "Field"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2270
+#: includes/Helpers/PollHelper.php:2269
 msgid "Following database tables will be reset/deleted and then re-created."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2232
+#: includes/Helpers/PollHelper.php:2231
 msgid ""
 "Following option values created by this plugin(including addon) from "
 "WordPress core option table"
@@ -622,7 +663,7 @@ msgid ""
 "not expire. Default is 30 days"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1565 includes/CBXPollAdmin.php:1566
+#: includes/CBXPollAdmin.php:1561 includes/CBXPollAdmin.php:1562
 msgid "Free Support"
 msgstr ""
 
@@ -638,7 +679,7 @@ msgstr ""
 msgid "From name"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2538
+#: includes/Helpers/PollHelper.php:2531
 msgid "General Template"
 msgstr ""
 
@@ -646,7 +687,7 @@ msgstr ""
 msgid "Get Free & Pro Addons"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2329
+#: includes/Helpers/PollHelper.php:2327
 msgid "Global Email Template"
 msgstr ""
 
@@ -658,13 +699,15 @@ msgstr ""
 msgid "Go to Settings"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:734 includes/CBXPollAdmin.php:1737
+#: includes/CBXPollAdmin.php:734 includes/CBXPollAdmin.php:1735
+#: includes/CBXPollAdmin.php:1855
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:154
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:139
-#: includes/Widgets/Classic/Single/views/admin.php:61
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:61
 msgid "Grid"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:754 includes/Helpers/PollHelper.php:772
+#: includes/Helpers/PollHelper.php:782 includes/Helpers/PollHelper.php:800
 msgid "Guest"
 msgstr ""
 
@@ -676,7 +719,7 @@ msgstr ""
 msgid "Header Image"
 msgstr ""
 
-#: templates/admin/dashboard.php:161 templates/admin/support.php:165
+#: templates/admin/dashboard.php:161 templates/admin/support.php:163
 msgid "Help & Supports"
 msgstr ""
 
@@ -703,7 +746,7 @@ msgstr ""
 msgid "https://codeboxr.com/product/cbx-poll-for-wordpress/"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2395
+#: includes/Helpers/PollHelper.php:2392
 msgid "hue selection slider"
 msgstr ""
 
@@ -712,7 +755,7 @@ msgid ""
 "If set polls will never expire. You can also set individual poll end time."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2400
+#: includes/Helpers/PollHelper.php:2397
 msgid "Info"
 msgstr ""
 
@@ -724,13 +767,15 @@ msgstr ""
 msgid "Label"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:733 includes/CBXPollAdmin.php:1736
+#: includes/CBXPollAdmin.php:733 includes/CBXPollAdmin.php:1734
+#: includes/CBXPollAdmin.php:1854
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:153
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:138
-#: includes/Widgets/Classic/Single/views/admin.php:60
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:60
 msgid "List"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2404
+#: includes/Helpers/PollHelper.php:2401
 msgid "Loading"
 msgstr ""
 
@@ -764,35 +809,40 @@ msgstr ""
 msgid "N/A"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:680 includes/Helpers/PollHelper.php:1719
+#: includes/CBXPollAdmin.php:680 includes/Helpers/PollHelper.php:1706
 msgid "Never Expire"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:297
+#: includes/Helpers/PollHelper.php:290
 msgid "New Category Name"
 msgstr ""
 
-#: templates/admin/support.php:221
+#: templates/admin/support.php:219
 msgid "New Plugins: HRM & ERP "
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:247
+#: includes/Helpers/PollHelper.php:240
 msgid "New Poll"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:342
+#: includes/Helpers/PollHelper.php:335
 msgid "New Tag Name"
 msgstr ""
 
 #: includes/CBXPollAdmin.php:645 includes/CBXPollAdmin.php:675
 #: includes/CBXPollAdmin.php:687 includes/CBXPollAdmin.php:699
 #: includes/CBXPollAdmin.php:755 includes/CBXPollAdmin.php:868
-#: includes/CBXPollAdmin.php:1175 includes/CBXPollAdmin.php:1723
-#: includes/Helpers/PollHelper.php:1713 includes/Helpers/PollHelper.php:1726
-#: includes/Helpers/PollHelper.php:1740 includes/Helpers/PollHelper.php:1772
-#: includes/Helpers/PollHelper.php:2375
+#: includes/CBXPollAdmin.php:1171 includes/CBXPollAdmin.php:1721
+#: includes/CBXPollAdmin.php:1841 includes/Helpers/PollHelper.php:1713
+#: includes/Helpers/PollHelper.php:1734 includes/Helpers/PollHelper.php:1748
+#: includes/Helpers/PollHelper.php:1780 includes/Helpers/PollHelper.php:2372
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:139
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:124
-#: includes/Widgets/Classic/Single/views/admin.php:51
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:98
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:109
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:100
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:111
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:51
 msgid "No"
 msgstr ""
 
@@ -806,35 +856,35 @@ msgstr ""
 msgid "No approved vote yet"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:254
+#: includes/Helpers/PollHelper.php:247
 msgid "No books found in Trash."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:253
+#: includes/Helpers/PollHelper.php:246
 msgid "No books found."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:308
+#: includes/Helpers/PollHelper.php:301
 msgid "No Categories"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1176
+#: includes/CBXPollAdmin.php:1172
 msgid "No comments"
 msgstr ""
 
-#: includes/CBXPollPublic.php:357
+#: includes/CBXPollPublic.php:359
 msgid "No poll found"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:353
+#: includes/Helpers/PollHelper.php:346
 msgid "No Tags"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:307 includes/Helpers/PollHelper.php:352
+#: includes/Helpers/PollHelper.php:300 includes/Helpers/PollHelper.php:345
 msgid "Not Found"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:978
+#: includes/Helpers/PollHelper.php:999
 msgid ""
 "Note: Poll is not published yet or poll doesn't exists. You are checking "
 "this as administrator/editor."
@@ -854,7 +904,11 @@ msgstr ""
 msgid "Number of days"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2406
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:105
+msgid "Number of polls to display per page"
+msgstr ""
+
+#: includes/Helpers/PollHelper.php:2403
 msgid "OK"
 msgstr ""
 
@@ -862,77 +916,77 @@ msgstr ""
 msgid "On Uninstall delete plugin data"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2369 includes/Helpers/PollHelper.php:2377
+#: includes/Helpers/PollHelper.php:2366 includes/Helpers/PollHelper.php:2374
 msgid "Once you delete, it's gone forever. You can not revert it back."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2243 includes/Helpers/PollHelper.php:2264
+#: includes/Helpers/PollHelper.php:2242 includes/Helpers/PollHelper.php:2263
 msgid "Option ID"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2242 includes/Helpers/PollHelper.php:2263
+#: includes/Helpers/PollHelper.php:2241 includes/Helpers/PollHelper.php:2262
 msgid "Option Name"
 msgstr ""
 
-#: templates/admin/dashboard.php:114 templates/admin/support.php:289
+#: templates/admin/dashboard.php:114 templates/admin/support.php:287
 msgid "Other WordPress Plugins"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:255
+#: includes/Helpers/PollHelper.php:248
 msgctxt ""
 "Overrides the “Featured Image” phrase for this post type. Added in 4.3"
 msgid "Poll Cover Image"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:260
+#: includes/Helpers/PollHelper.php:253
 msgctxt ""
 "Overrides the “Insert into post”/”Insert into page” phrase (used when "
 "inserting media into a post). Added in 4.4"
 msgid "Insert into book"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:257
+#: includes/Helpers/PollHelper.php:250
 msgctxt ""
 "Overrides the “Remove featured image” phrase for this post type. Added in 4.3"
 msgid "Remove cover image"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:256
+#: includes/Helpers/PollHelper.php:249
 msgctxt ""
 "Overrides the “Set featured image” phrase for this post type. Added in 4.3"
 msgid "Set cover image"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:261
+#: includes/Helpers/PollHelper.php:254
 msgctxt ""
 "Overrides the “Uploaded to this post”/”Uploaded to this page” phrase (used "
 "when viewing media attached to a post). Added in 4.4"
 msgid "Uploaded to this book"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:258
+#: includes/Helpers/PollHelper.php:251
 msgctxt ""
 "Overrides the “Use as featured image” phrase for this post type. Added in 4.3"
 msgid "Use as cover image"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:295
+#: includes/Helpers/PollHelper.php:288
 msgid "Parent Category"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:296
+#: includes/Helpers/PollHelper.php:289
 msgid "Parent Category:"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:252
+#: includes/Helpers/PollHelper.php:245
 msgid "Parent Polls:"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:340
+#: includes/Helpers/PollHelper.php:333
 msgid "Parent Tag"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:341
+#: includes/Helpers/PollHelper.php:334
 msgid "Parent Tag:"
 msgstr ""
 
@@ -940,7 +994,16 @@ msgstr ""
 msgid "Pending Review"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1902
+#: includes/CBXPollAdmin.php:1894
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:102
+msgid "Per Page"
+msgstr ""
+
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:88
+msgid "Per Page(For all -1)"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:2056
 msgid "Permalink cache cleared successfully"
 msgstr ""
 
@@ -962,29 +1025,29 @@ msgid ""
 "changing any slug."
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1350
+#: includes/CBXPollAdmin.php:1346
 msgid "Please save the post once to enter poll answers."
 msgstr ""
 
 #: includes/PollSettings.php:619 includes/PollSettings.php:682
-#: includes/PollSettings.php:1179 includes/Helpers/PollHelper.php:2352
-#: includes/Helpers/PollHelper.php:2361
+#: includes/PollSettings.php:1179 includes/Helpers/PollHelper.php:2349
+#: includes/Helpers/PollHelper.php:2358
 msgid "Please Select"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1263 includes/CBXPollAdmin.php:1287
+#: includes/CBXPollAdmin.php:1259 includes/CBXPollAdmin.php:1283
 msgid "Please select"
 msgstr ""
 
-#: includes/CBXPollPublic.php:281
+#: includes/CBXPollPublic.php:282
 msgid "Please select at least one answer"
 msgstr ""
 
-#: includes/CBXPollPublic.php:282
+#: includes/CBXPollPublic.php:283
 msgid "Please write note for voting reason other"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1769 includes/Helpers/PollHelper.php:242
+#: includes/CBXPollAdmin.php:1767 includes/Helpers/PollHelper.php:235
 msgid "Poll"
 msgstr ""
 
@@ -992,7 +1055,7 @@ msgstr ""
 msgid "Poll and vote system for WordPress"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1153
+#: includes/CBXPollAdmin.php:1149
 msgid "Poll Answers"
 msgstr ""
 
@@ -1004,7 +1067,7 @@ msgstr ""
 msgid "Poll category slug. Default: poll-cat"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:624 includes/Helpers/PollHelper.php:2321
+#: includes/CBXPollAdmin.php:624 includes/Helpers/PollHelper.php:2319
 msgid "Poll Default Settings"
 msgstr ""
 
@@ -1012,26 +1075,42 @@ msgstr ""
 msgid "Poll details url slug"
 msgstr ""
 
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:127
+msgid "Poll display"
+msgstr ""
+
 #: includes/CBXPollAdmin.php:792
 msgid "Poll Email Template"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1689
+#: includes/Helpers/PollHelper.php:1698
 msgid ""
-"Poll End Date.  [<strong> Note:</strong> Field required. Default is next "
-"seven days. ]"
+"Poll End Date(Also depends on Never expire field).  [<strong> Note:</strong> "
+"Field required. Default is next seven days. ]"
+msgstr ""
+
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:127
+msgid "Poll from any user id"
 msgstr ""
 
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:87
 msgid "poll id here"
 msgstr ""
 
-#: includes/Widgets/Classic/Single/CBXPollSingleClassicWidget.php:109
+#: includes/Widgets/Classic/SinglePoll/CBXPollSingleClassicWidget.php:108
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:168
 msgid "Poll id missing or poll doesn't exists"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1088
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:82
+msgid "Poll ID(For multiple use comma)"
+msgstr ""
+
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:143
+msgid "Poll listing display"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:1084
 msgid "Poll Options"
 msgstr ""
 
@@ -1039,11 +1118,11 @@ msgstr ""
 msgid "Poll Post ID"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1928
+#: includes/CBXPollAdmin.php:2082
 msgid "Poll reset setting html loaded successfully"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1092
+#: includes/CBXPollAdmin.php:1088
 msgid "Poll Result"
 msgstr ""
 
@@ -1054,7 +1133,7 @@ msgid ""
 "poll-for-wordpress/\" target=\"_blank\">here</a>"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1952
+#: includes/CBXPollAdmin.php:2106
 msgid "Poll setting reset scheduled successfully"
 msgstr ""
 
@@ -1066,12 +1145,12 @@ msgstr ""
 msgid "Poll Slugs and Urls"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1681
+#: includes/Helpers/PollHelper.php:1690
 msgid ""
 "Poll Start Date. [<strong> Note:</strong> Field required. Default is today]"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1447
+#: includes/Helpers/PollHelper.php:1460
 msgid "Poll Status: Yet to start"
 msgstr ""
 
@@ -1087,15 +1166,15 @@ msgstr ""
 msgid "Poll: Global Settings"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:915 includes/Helpers/PollHelper.php:241
+#: includes/CBXPollAdmin.php:915 includes/Helpers/PollHelper.php:234
 msgid "Polls"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:305
+#: includes/Helpers/PollHelper.php:298
 msgid "Popular Categories"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:350
+#: includes/Helpers/PollHelper.php:343
 msgid "Popular Tags"
 msgstr ""
 
@@ -1103,7 +1182,7 @@ msgstr ""
 msgid "Private"
 msgstr ""
 
-#: templates/admin/support.php:214
+#: templates/admin/support.php:212
 msgid "Pro Addon Support"
 msgstr ""
 
@@ -1132,7 +1211,7 @@ msgstr ""
 msgid "Recipient(s)"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1838
+#: includes/Helpers/PollHelper.php:1846
 msgid "Remove"
 msgstr ""
 
@@ -1144,7 +1223,7 @@ msgstr ""
 msgid "Reply to email"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2349
+#: includes/Helpers/PollHelper.php:2346
 msgid "Request failed, please reload the page."
 msgstr ""
 
@@ -1160,24 +1239,24 @@ msgstr ""
 msgid "Reset option values and all tables created by this plugin"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:630 includes/Helpers/PollHelper.php:1756
+#: includes/CBXPollAdmin.php:630 includes/Helpers/PollHelper.php:1764
 msgid "Result Chart Style"
 msgstr ""
 
-#: templates/admin/support.php:194
+#: templates/admin/support.php:192
 msgid "Review & Rate CBX Poll Plugin"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1567 includes/CBXPollAdmin.php:1568
+#: includes/CBXPollAdmin.php:1563 includes/CBXPollAdmin.php:1564
 msgid "Reviews"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2385
+#: includes/Helpers/PollHelper.php:2382
 #: templates/admin/email_manager_edit.php:48
 msgid "Save"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2390
+#: includes/Helpers/PollHelper.php:2387
 msgid "save and close"
 msgstr ""
 
@@ -1193,70 +1272,71 @@ msgstr ""
 msgid "Scheduled"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:262
+#: includes/Helpers/PollHelper.php:255
 msgctxt ""
 "Screen reader text for the filter links heading on the post type listing "
 "screen. Default “Filter posts list”/”Filter pages list”. Added in 4.4"
 msgid "Filter books list"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:264
+#: includes/Helpers/PollHelper.php:257
 msgctxt ""
 "Screen reader text for the items list heading on the post type listing "
 "screen. Default “Posts list”/”Pages list”. Added in 4.4"
 msgid "Polls list"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:263
+#: includes/Helpers/PollHelper.php:256
 msgctxt ""
 "Screen reader text for the pagination heading on the post type listing "
 "screen. Default “Posts list navigation”/”Pages list navigation”. Added in 4.4"
 msgid "Polls list navigation"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:306
+#: includes/Helpers/PollHelper.php:299
 msgid "Search Categories"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:251
+#: includes/Helpers/PollHelper.php:244
 msgid "Search Polls"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:351
+#: includes/Helpers/PollHelper.php:344
 msgid "Search Tags"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2362
+#: includes/Helpers/PollHelper.php:2359
 msgid "Search..."
 msgstr ""
 
-#: includes/CBXPollAdmin.php:2031
+#: includes/CBXPollAdmin.php:2185
 msgid "Security check failed!"
 msgstr ""
 
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:125
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:110
 msgid "Select Chart Type"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1757
+#: includes/Helpers/PollHelper.php:1765
 msgid "Select how you want to show poll result."
 msgstr ""
 
-#: includes/CBXPollAdmin.php:693 includes/Helpers/PollHelper.php:1733
+#: includes/CBXPollAdmin.php:693 includes/Helpers/PollHelper.php:1741
 msgid ""
 "Select if you want poll to show result before expires. After expires the "
 "result will be shown always. Please check it if poll never expires."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1707
+#: includes/Helpers/PollHelper.php:1728
 msgid "Select if you want to show content."
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1689
+#: includes/CBXPollAdmin.php:1687
 msgid "Select Poll"
 msgstr ""
 
-#: includes/Widgets/Classic/Single/views/admin.php:20
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:20
 msgid "Select Poll(Poll post id)"
 msgstr ""
 
@@ -1264,45 +1344,59 @@ msgstr ""
 msgid "Select user roles"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2396
+#: includes/Helpers/PollHelper.php:2393
 msgid "selection slider"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:302
+#: includes/Helpers/PollHelper.php:295
 msgid "Separate Categories with commas"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:347
+#: includes/Helpers/PollHelper.php:340
 msgid "Separate Tags with commas"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:909 includes/CBXPollAdmin.php:1543
+#: includes/CBXPollAdmin.php:909 includes/CBXPollAdmin.php:1539
 msgid "Settings"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1096
+#: includes/CBXPollAdmin.php:1092
 msgid "Shortcode"
+msgstr ""
+
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:95
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:97
+msgid "Show Description"
 msgstr ""
 
 #: includes/CBXPollAdmin.php:670
 msgid "Show description from poll post type"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2129
+#: includes/Helpers/PollHelper.php:2132
 msgid "Show nothing!"
+msgstr ""
+
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:106
+msgid "Show Poll Answer as Grid"
+msgstr ""
+
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:108
+msgid "Show Poll as Grid"
 msgstr ""
 
 #: includes/CBXPollAdmin.php:669
 msgid "Show Poll Description"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1773
+#: includes/CBXPollAdmin.php:1771 includes/CBXPollAdmin.php:1890
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:135
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:120
-#: includes/Widgets/Classic/Single/views/admin.php:44
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:44
 msgid "Show Poll description"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1706
+#: includes/Helpers/PollHelper.php:1727
 msgid "Show Poll Description in shortcode"
 msgstr ""
 
@@ -1316,7 +1410,7 @@ msgid ""
 "wordpress core"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:692 includes/Helpers/PollHelper.php:1732
+#: includes/CBXPollAdmin.php:692 includes/Helpers/PollHelper.php:1740
 msgid "Show result before expires"
 msgstr ""
 
@@ -1328,7 +1422,7 @@ msgstr ""
 msgid "Slug used for permalink for poll details url"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:2067
+#: includes/CBXPollAdmin.php:2221
 msgid "Sorry, invalid email id"
 msgstr ""
 
@@ -1337,37 +1431,41 @@ msgstr ""
 msgid "Sorry, log in feature is not available from this area."
 msgstr ""
 
-#: includes/CBXPollPublic.php:648
+#: includes/CBXPollPublic.php:640
 msgid "Sorry, poll didn't start yet."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:981
+#: includes/Helpers/PollHelper.php:1002
 msgid "Sorry, poll is not published yet or poll doesn't exists."
 msgstr ""
 
-#: includes/CBXPollPublic.php:788
+#: includes/CBXPollPublic.php:780
 msgid "Sorry, something wrong while voting, please refresh this page"
 msgstr ""
 
-#: includes/CBXPollPublic.php:671
+#: includes/CBXPollPublic.php:663
 msgid "Sorry, you are not allowed to vote."
 msgstr ""
 
-#: includes/CBXPollPublic.php:659
+#: includes/CBXPollPublic.php:651
 msgid "Sorry, you can not vote. Poll has already expired."
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1906 includes/CBXPollAdmin.php:1932
-#: includes/CBXPollAdmin.php:1957
+#: includes/CBXPollAdmin.php:2060 includes/CBXPollAdmin.php:2086
+#: includes/CBXPollAdmin.php:2111
 msgid "Sorry, you don't have enough permission"
 msgstr ""
 
 #: includes/Helpers/cbxpoll-functions.php:265
-#: includes/Helpers/PollHelper.php:688 includes/Helpers/PollHelper.php:705
+#: includes/Helpers/PollHelper.php:719 includes/Helpers/PollHelper.php:735
 msgid "Spam"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:993 includes/Helpers/PollHelper.php:1680
+#: includes/CBXPollAdmin.php:2343
+msgid "Start a new poll"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:993 includes/Helpers/PollHelper.php:1689
 msgid "Start Date"
 msgstr ""
 
@@ -1379,7 +1477,7 @@ msgstr ""
 msgid "Subject"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2401
+#: includes/Helpers/PollHelper.php:2398
 msgid "Success"
 msgstr ""
 
@@ -1391,11 +1489,11 @@ msgstr ""
 msgid "System User/Guest"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2276 includes/Helpers/PollHelper.php:2298
+#: includes/Helpers/PollHelper.php:2275 includes/Helpers/PollHelper.php:2297
 msgid "Table Name"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2277 includes/Helpers/PollHelper.php:2299
+#: includes/Helpers/PollHelper.php:2276 includes/Helpers/PollHelper.php:2298
 msgid "Table Name in DB"
 msgstr ""
 
@@ -1403,24 +1501,24 @@ msgstr ""
 msgid "Tag Slug"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:338
+#: includes/Helpers/PollHelper.php:331
 msgid "Tags"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:354
+#: includes/Helpers/PollHelper.php:347
 msgid "Tags list"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:355
+#: includes/Helpers/PollHelper.php:348
 msgid "Tags list navigation"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:291
+#: includes/Helpers/PollHelper.php:284
 msgctxt "Taxonomy General Name"
 msgid "Categories"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:336
+#: includes/Helpers/PollHelper.php:329
 msgctxt "Taxonomy General Name"
 msgid "Tags"
 msgstr ""
@@ -1429,12 +1527,12 @@ msgstr ""
 msgid "Taxonomy Settings"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:292
+#: includes/Helpers/PollHelper.php:285
 msgctxt "Taxonomy Singular Name"
 msgid "Category"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:337
+#: includes/Helpers/PollHelper.php:330
 msgctxt "Taxonomy Singular Name"
 msgid "Tag"
 msgstr ""
@@ -1448,7 +1546,7 @@ msgid "Text to appear below the main email content."
 msgstr ""
 
 #. 1: Plugin Version 2. Product details url
-#: includes/CBXPollAdmin.php:1619
+#: includes/CBXPollAdmin.php:1615
 #, php-format
 msgid ""
 "Thanks for installing/deactivating <strong>CBX Poll</strong> V%1$s - <a "
@@ -1456,29 +1554,29 @@ msgid ""
 msgstr ""
 
 #. 1: Plugin Version 2. Product details url
-#: includes/CBXPollAdmin.php:1640
+#: includes/CBXPollAdmin.php:1636
 #, php-format
 msgid ""
 "Thanks for upgrading <strong>CBX Poll</strong> V%1$s , enjoy the new "
 "features and bug fixes - <a href=\"%2$s\" target=\"_blank\">Codeboxr Team</a>"
 msgstr ""
 
-#: includes/CBXPollPublic.php:843
+#: includes/CBXPollPublic.php:832
 msgid "Thanks for voting!"
 msgstr ""
 
 #. 1: Poll answer made by user
-#: includes/Helpers/PollHelper.php:1180 includes/Helpers/PollHelper.php:1184
+#: includes/Helpers/PollHelper.php:1193 includes/Helpers/PollHelper.php:1197
 #, php-format
 msgid ""
 "The Poll is out of date. You have already voted for <strong>\"%s\"</strong>"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1190
+#: includes/Helpers/PollHelper.php:1203
 msgid "The Poll is out of date. You have not voted."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:259
+#: includes/Helpers/PollHelper.php:252
 msgctxt ""
 "The post type archive label used in nav menus. Default “Post Archives”. "
 "Added in 4.4"
@@ -1507,12 +1605,12 @@ msgstr ""
 msgid "This page has shortcode %s"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2399
+#: includes/Helpers/PollHelper.php:2396
 msgid "Tip"
 msgstr ""
 
 #: templates/admin/email_manager_list.php:30
-#: includes/Widgets/Classic/Single/views/admin.php:14
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:14
 msgid "Title"
 msgstr ""
 
@@ -1520,16 +1618,24 @@ msgstr ""
 msgid "Toggle All Sections"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2382
+#: includes/Helpers/PollHelper.php:2379
 msgid "toggle color picker dialog"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2333
+#: includes/Helpers/PollHelper.php:2331
 msgid "Tools"
 msgstr ""
 
 #: includes/CBXPollAdmin.php:857
 msgid "Tools Settings"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:2321
+msgid "Total Polls"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:2336
+msgid "Total Votes"
 msgstr ""
 
 #. 1: Total Votes
@@ -1547,7 +1653,7 @@ msgstr ""
 msgid "Trashed"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1573 includes/CBXPollAdmin.php:1574
+#: includes/CBXPollAdmin.php:1569 includes/CBXPollAdmin.php:1570
 msgid "Try Pro Addon"
 msgstr ""
 
@@ -1555,11 +1661,11 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:686 includes/Helpers/PollHelper.php:703
+#: includes/Helpers/PollHelper.php:717 includes/Helpers/PollHelper.php:733
 msgid "Unapproved"
 msgstr ""
 
-#: includes/PollSettings.php:513 includes/Helpers/PollHelper.php:2236
+#: includes/PollSettings.php:513 includes/Helpers/PollHelper.php:2235
 msgid "Uncheck All"
 msgstr ""
 
@@ -1571,11 +1677,11 @@ msgstr ""
 msgid "Unknown Answer"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1167 includes/Helpers/PollHelper.php:1273
+#: includes/Helpers/PollHelper.php:1180 includes/Helpers/PollHelper.php:1286
 msgid "Unknown or answer deleted"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2445 includes/Helpers/PollHelper.php:2471
+#: includes/Helpers/PollHelper.php:2441 includes/Helpers/PollHelper.php:2466
 msgid "Unnamed"
 msgstr ""
 
@@ -1589,61 +1695,72 @@ msgid "Unserializing instances of this class is forbidden."
 msgstr ""
 
 #: includes/Helpers/cbxpoll-functions.php:266
-#: includes/Helpers/PollHelper.php:689 includes/Helpers/PollHelper.php:706
+#: includes/Helpers/PollHelper.php:720 includes/Helpers/PollHelper.php:736
 msgid "Unverified"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:300
+#: includes/Helpers/PollHelper.php:293
 msgid "Update Category"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:345
+#: includes/Helpers/PollHelper.php:338
 msgid "Update Tag"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2325
+#: includes/Helpers/PollHelper.php:2323
 msgid "Urls & Slugs"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1716
+#: includes/CBXPollAdmin.php:1714 includes/CBXPollAdmin.php:1834
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:117
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:140
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:102
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:125
-#: includes/Widgets/Classic/Single/views/admin.php:40
-#: includes/Widgets/Classic/Single/views/admin.php:53
-#: includes/Widgets/Classic/Single/views/admin.php:63
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:40
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:53
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:63
 msgid "Use from poll post setting"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1724 includes/CBXPollAdmin.php:1738
+#: includes/CBXPollAdmin.php:1722 includes/CBXPollAdmin.php:1736
+#: includes/CBXPollAdmin.php:1842
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:140
 msgid "Use Poll Post Setting"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2384
+#: includes/Helpers/PollHelper.php:2381
 msgid "use previous color"
+msgstr ""
+
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:91
+msgid "User ID"
+msgstr ""
+
+#: includes/CBXPollAdmin.php:1895
+msgid "User ID(Polls from any suer)"
 msgstr ""
 
 #: includes/PollSettings.php:1171
 msgid "View"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:301
+#: includes/Helpers/PollHelper.php:294
 msgid "View Category"
 msgstr ""
 
-#: includes/CBXPollPublic.php:371
+#: includes/CBXPollPublic.php:373
 msgid "View More Polls"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:249
+#: includes/Helpers/PollHelper.php:242
 msgid "View Poll"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:346
+#: includes/Helpers/PollHelper.php:339
 msgid "View Tag"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1417
+#: includes/Helpers/PollHelper.php:1430
 msgid "Vote"
 msgstr ""
 
@@ -1651,7 +1768,7 @@ msgstr ""
 msgid "Votes"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1698
+#: includes/Helpers/PollHelper.php:1719
 msgid "Which user role will have vote capability"
 msgstr ""
 
@@ -1659,48 +1776,53 @@ msgstr ""
 msgid "which user role will have vote capability"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:650 includes/Helpers/PollHelper.php:1697
+#: includes/CBXPollAdmin.php:650 includes/Helpers/PollHelper.php:1718
 msgid "Who Can Vote"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2353
+#: includes/Helpers/PollHelper.php:2350
 msgid "Window Title"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:2127
+#: includes/Helpers/PollHelper.php:2130
 msgid "WordPress Core Login Form"
 msgstr ""
 
 #: includes/CBXPollAdmin.php:644 includes/CBXPollAdmin.php:674
 #: includes/CBXPollAdmin.php:686 includes/CBXPollAdmin.php:698
 #: includes/CBXPollAdmin.php:754 includes/CBXPollAdmin.php:867
-#: includes/CBXPollAdmin.php:1174 includes/CBXPollAdmin.php:1722
-#: includes/Helpers/PollHelper.php:1712 includes/Helpers/PollHelper.php:1725
-#: includes/Helpers/PollHelper.php:1739 includes/Helpers/PollHelper.php:1771
-#: includes/Helpers/PollHelper.php:2374
+#: includes/CBXPollAdmin.php:1170 includes/CBXPollAdmin.php:1720
+#: includes/CBXPollAdmin.php:1840 includes/Helpers/PollHelper.php:1712
+#: includes/Helpers/PollHelper.php:1733 includes/Helpers/PollHelper.php:1747
+#: includes/Helpers/PollHelper.php:1779 includes/Helpers/PollHelper.php:2371
+#: includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php:138
 #: includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php:123
-#: includes/Widgets/Classic/Single/views/admin.php:49
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:99
+#: includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php:110
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:101
+#: includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php:112
+#: includes/Widgets/Classic/SinglePoll/views/admin.php:49
 msgid "Yes"
 msgstr ""
 
-#: includes/CBXPollAdmin.php:1029 includes/CBXPollAdmin.php:1037
+#: includes/CBXPollAdmin.php:1025 includes/CBXPollAdmin.php:1033
 msgid "Yet to Start"
 msgstr ""
 
-#: includes/CBXPollPublic.php:765
+#: includes/CBXPollPublic.php:756
 msgid "You already voted this poll !"
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1217
+#: includes/Helpers/PollHelper.php:1230
 msgid "You are not allowed to vote."
 msgstr ""
 
-#: includes/Helpers/PollHelper.php:1290
+#: includes/Helpers/PollHelper.php:1303
 msgid "You have already voted "
 msgstr ""
 
 #. 1: User's answer for vote
-#: includes/Helpers/PollHelper.php:1287
+#: includes/Helpers/PollHelper.php:1300
 #, php-format
 msgid "You have already voted for <strong>\"%s\"</strong>"
 msgstr ""

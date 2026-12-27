@@ -26,7 +26,7 @@ $doc_url    = PollHelper::url_utmy( 'https://codeboxr.com/doc/cbxpoll-doc/' );
                     <div class="wp-heading-wrap-left pull-left">
                         <?php do_action( 'cbxpoll_wpheading_wrap_left_before', 'support' ); ?>
                         <h1 class="wp-heading-inline wp-heading-inline-cbxpoll">
-                            <?php esc_html_e( 'CBX Poll: Support & Docs', 'cbxpoll' ); ?>
+                            <?php esc_html_e( 'CBX Poll - Poll & Voting System: Support & Docs', 'cbxpoll' ); ?>
                         </h1>
                         <?php do_action( 'cbxpoll_wpheading_wrap_left_before', 'support' ); ?>
                     </div>
@@ -85,25 +85,31 @@ $doc_url    = PollHelper::url_utmy( 'https://codeboxr.com/doc/cbxpoll-doc/' );
                     <div class="content">
                         <div class="releases">
                             <div class="release">
+                                <h3>Version 2.0.6</h3>
+                                <ul>
+                                    <li class="updated">WordPress 7.2 compatibility.</li>
+                                    <li class="added">Pro Addon V2.0.4 released.</li>
+                                    <li class="new">Add WPBakery widget for single poll (Shortcode - cbxpoll compatible).</li>
+                                    <li class="new">Add WPBakery widget for poll listing (Shortcode - cbxpolls compatible).</li>
+                                    <li class="new">Poll listing new Gutenberg block added.</li>
+                                    <li class="new">Poll listing new Elementor widget added.</li>
+                                    <li class="new">Admin Dashboard listing got a new stat section at top.</li>
+                                    <li class="improvements">[improved] Improved email templates.</li>
+                                </ul>
+                            </div>
+                            <div class="release">
                                 <h3>Version 2.0.5</h3>
                                 <ul>
-                                    <li class="updated">WordPress 7.1 compatible.</li>
-                                    <li class="new">Pro Addon V2.0.3 released.</li>
-                                    <li class="updated">Plugin check 2.1.0 compatible.</li>
+                                    <li class="updated">WordPress 7.1 compatibility.</li>
+                                    <li class="added">Pro Addon V2.0.3.</li>
+                                    <li class="updated">Plugin Check 2.1.0 compatibility.</li>
                                 </ul>
                             </div>
                             <div class="release">
                                 <h3>Version 2.0.4</h3>
                                 <ul>
-                                    <li class="updated">Misc changes.</li>
-                                    <li class="updated">Pro Addon V2.0.2 released.</li>
-                                </ul>
-                            </div>
-                            <div class="release">
-                                <h3>Version 2.0.3</h3>
-                                <ul>
-                                    <li class="new">Added Category taxonomy for poll.</li>
-                                    <li class="new">Added Tag taxonomy for poll.</li>
+                                    <li class="updated">Miscellaneous changes.</li>
+                                    <li class="updated">Pro Addon V2.0.2.</li>
                                 </ul>
                             </div>
                         </div>
@@ -119,10 +125,19 @@ $doc_url    = PollHelper::url_utmy( 'https://codeboxr.com/doc/cbxpoll-doc/' );
                         <div class="cbx-backend-settings-row">
                             <div class="releases">
                                 <div class="release">
+                                    <h3>Version 2.0.4</h3>
+                                    <ul>
+                                        <li class="updated">WordPress 7.2 compatibility.</li>
+                                        <li class="added">Core plugin V2.0.6 released.</li>
+                                        <li class="new">User frontend dashboard wp bakery widget(Shortcode cbxpoll_dashboard compatible).</li>
+                                        <li class="improvements">[improved] Email templates improved.</li>
+                                    </ul>
+                                </div>
+                                <div class="release">
                                     <h3>Version 2.0.3</h3>
                                     <ul>
                                         <li class="updated">Uncanny integration for on poll vote - added category taxonomy condition.</li>
-                                        <li class="fixed">Fixed elementor widget.</li>
+                                        <li class="fixed">Fixed elementor widget loading error.</li>
                                         <li class="updated">WordPress 7.1 compatible.</li>
                                         <li class="new">Core Plugin V2.0.5 released.</li>
                                         <li class="updated">Plugin check 2.1.0 compatible.</li>
@@ -133,23 +148,6 @@ $doc_url    = PollHelper::url_utmy( 'https://codeboxr.com/doc/cbxpoll-doc/' );
                                     <ul>
                                         <li class="updated">Uncanny integration for on poll vote - added category taxonomy condition.</li>
                                         <li class="improvements">[improved] Admin poll listing or poll edit screen vote reset click now shows confirm dialog.</li>
-                                    </ul>
-                                </div>
-                                <div class="release">
-                                    <h3>Version 2.0.1</h3>
-                                    <ul>
-                                        <li class="new">Added automatic plugin update features, need to add licence information in plugin setting.</li>
-                                        <li class="updated">WordPress 6.9 compatible.</li>
-                                    </ul>
-                                </div>
-                                <div class="release">
-                                    <h3>Version 2.0.0</h3>
-                                    <ul>
-                                        <li class="updated">Dashboard style updated.</li>
-                                        <li class="new">Plugin check version V1.3.1 compatible.</li>
-                                        <li class="updated">WordPress core V6.8 compatible.</li>
-                                        <li class="new">SVG icon added everywhere.</li>
-                                        <li class="updated">Core plugin V2.0.0 released.</li>
                                     </ul>
                                 </div>
                             </div>

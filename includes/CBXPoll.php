@@ -230,8 +230,10 @@ final class CBXPoll {
 		], 10, 2 );
 
 
-		//gutenberg
-		add_action( 'init', [ $plugin_admin, 'gutenberg_blocks' ] );
+		//gutenberg blocks
+		add_action( 'init', [ $plugin_admin, 'singlepoll_block' ] );
+		add_action( 'init', [ $plugin_admin, 'polllisting_block' ] );
+
 		if ( version_compare( $wp_version, '5.8' ) >= 0 ) {
 			add_filter( 'block_categories_all', [ $plugin_admin, 'gutenberg_block_categories' ], 10, 2 );
 		} else {
@@ -248,6 +250,8 @@ final class CBXPoll {
 		add_action( 'wp_ajax_cbxpoll_permalink_cache_clear', [ $plugin_admin, 'permalink_cache_clear' ] );
 
         add_action( 'admin_init', [ $plugin_admin, 'save_email_setting' ] );
+
+		add_action('all_admin_notices', [$plugin_admin, 'polladmin_stat_boxes']);
 	}//end method define_admin_hooks
 
 	/**
@@ -293,6 +297,11 @@ final class CBXPoll {
 
 		//elementor
 		add_action( 'init', [ $plugin_public, 'init_misc' ] );
+
+		add_action( 'vc_before_init', [
+			$plugin_public,
+			'vc_before_init_actions'
+		] );                  //priority 12 works for both old and new version of vc
 
 		//add_action('admin_init', [$plugin_public,  'admin_init_ajax_lang']);
 	}//end method define_public_hooks

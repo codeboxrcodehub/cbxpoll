@@ -1,5 +1,70 @@
 'use strict';
 
+function cbxpoll_wp_unslash(value) {
+    if (typeof value === 'string') {
+        return value.replace(/\\(.)/gs, '$1');
+    }
+
+    if (Array.isArray(value)) {
+        return value.map(cbxpoll_wp_unslash);
+    }
+
+    if (value !== null && typeof value === 'object') {
+        return Object.fromEntries(
+            Object.entries(value).map(([key, val]) => [
+                key,
+                cbxpoll_wp_unslash(val)
+            ])
+        );
+    }
+
+    return value;
+}//end method cbxpoll_wp_unslash
+
+/**
+ * Convert a value to a PHP-like string for supported scalar values.
+ *
+ * @param {*} value
+ * @returns {string}
+ */
+function cbxpoll_to_string(value) {
+    if (value === null || typeof value === 'undefined') {
+        return '';
+    }
+
+    if (typeof value === 'boolean') {
+        return value ? '1' : '';
+    }
+
+    return String(value);
+}//end method cbxpoll_to_string
+
+/**
+ * WordPress-like HTML escaping.
+ *
+ * @param {*} value
+ * @returns {string}
+ */
+function cbxpoll_esc_html(value) {
+    return cbxpoll_to_string(value)
+        .replace(/[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g, '')
+        .replace(/&(?!(?:#\d+|#x[\da-f]+|[a-z][\da-z]+);)/gi, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+}//end method cbxpoll_esc_html
+
+/**
+ * WordPress-like attribute escaping.
+ *
+ * @param {*} value
+ * @returns {string}
+ */
+function cbxpoll_esc_attr(value) {
+    return cbxpoll_esc_html(value);
+}//end method cbxpoll_esc_attr
+
 var cbxpoll_awn_options_public = {
     labels: {
         tip          : cbxpollpublic.awn_options.tip,

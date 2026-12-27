@@ -1,10 +1,10 @@
-=== CBX Poll ===
+=== CBX Poll – Poll & Voting System ===
 Contributors: codeboxr, manchumahara
 Donate link: https://codeboxr.com
 Tags: poll,vote,survey,quiz,contest
 Requires at least: 6.9
-Tested up to: 7.1
-Stable tag: 2.0.5
+Tested up to: 7.2
+Stable tag: 2.0.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -63,8 +63,8 @@ Note: Full source code(including scss files) available at [Github Repo](https://
 * Extra answer type: Audio, video, photo, rich content/html content as answer (For every answer type plain answer title and color will be available)
 * Gallery system for images. Even audio, video can be set in gallery mode(Good fit for grid view)
 * Custom audio, video file for audio and video answer using the wordpress native audio video player
-* Social media video like youtube, vimeo, dailymotion, soundcloud etc are possible with audio, video type post
-* Buddypress Integration
+* Social media video like YouTube, Vimeo, Dailymotion, Soundcloud etc are possible with audio, video type post
+* BuddyPress Integration
 * Extra Result display: Twitter Style
 * Extra Result display: Pie Chart Style
 * Poll result log manager with delete feature
@@ -82,7 +82,7 @@ Note: Full source code(including scss files) available at [Github Repo](https://
 * Uncanny Automator
 
 ### 🧮 Guest user Login Integrations ###
-* Wordpress Core Login form (Core)
+* WordPress Core Login form (Core)
 * Login/register integration with WooCommerce(pro)
 * Login/register integration with Restrict Content Pro(pro)
 * Login/register integration with bbPress(pro)
@@ -121,19 +121,28 @@ Poll post type content is poll description.
 
 
 == Changelog ==
+= 2.0.6 =
+* [updated] WordPress 7.2 compatibility
+* [added] Pro Addon V2.0.4 released
+* [new] Add WPBakery widget for single poll (Shortcode - cbxpoll  compatible)
+* [new] Add WPBakery widget for poll listing (Shortcode - cbxpolls compatible)
+* [new] Poll listing new Gutenberg block added
+* [new] Poll listing new Elementor widget added
+* [new] Admin Dashboard listing got a new stat section at top
+* [improved] Improved email templates
 
 = 2.0.5 =
-* Updated: WordPress 7.1 compatibility
-* Added: Pro Addon V2.0.3
-* Updated: Plugin Check 2.1.0 compatibility
+* [updated] WordPress 7.1 compatibility
+* [added] Pro Addon V2.0.3
+* [updated] Plugin Check 2.1.0 compatibility
 
 = 2.0.4 =
-* Updated: Miscellaneous changes
-* Updated: Pro Addon V2.0.2
+* [updated] Miscellaneous changes
+* [Updated] Pro Addon V2.0.2
 
 = 2.0.3 =
-* Added: Category taxonomy for polls
-* Added: Tag taxonomy for polls
+* [added] Category taxonomy for polls
+* [added] Tag taxonomy for polls
 
 = 2.0.2 =
-* Fixed: An issue where the plugin settings left menu was hidden in some cases
+* [fixed] An issue where the plugin settings left menu was hidden in some cases

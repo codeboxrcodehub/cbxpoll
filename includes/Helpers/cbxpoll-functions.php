@@ -305,3 +305,94 @@ if ( ! function_exists( 'cbxpoll_login_url_with_redirect' ) ) {
         return $login_url;
     }//end function cbxpoll_login_url_with_redirect
 }
+
+if ( ! function_exists( 'cbxpoll_poll_total_votes' ) ) {
+	/**
+	 * Total votes of all polls
+	 *
+	 * @return int
+	 * @since 2.0.6
+	 */
+	function cbxpoll_poll_total_votes() {
+		return PollHelper::PollTotalVote();
+	}//end function cbxpoll_poll_total_votes
+}
+
+if ( ! function_exists( 'cbxpoll_poll_total_votes_by_user' ) ) {
+	/**
+	 * Total votes of all polls
+	 *
+	 * @return int
+	 * @since 2.0.6
+	 */
+	function cbxpoll_poll_total_votes_by_user($user_id) {
+		return PollHelper::PollTotalVoteByUser($user_id);
+	}//end function cbxpoll_poll_total_votes_by_user
+}
+
+if(!function_exists('cbxpoll_current_user_can_create_post_type')){
+	/**
+	 * Check whether the current user can create a specific post type.
+	 *
+	 * @param string $post_type Custom post type name.
+	 *
+	 * @return bool
+	 * @since 2.0.6
+	 */
+	function cbxpoll_current_user_can_create_post_type( $post_type ) {
+		$post_type_object = get_post_type_object( $post_type );
+
+		if ( ! $post_type_object || empty( $post_type_object->cap->create_posts ) ) {
+			return false;
+		}
+
+		return current_user_can( $post_type_object->cap->create_posts );
+	}
+}
+
+if(!function_exists('cbxpoll_flash_key')){
+	/**
+	 * Flash msg store key
+	 *
+	 * @return string
+	 *
+	 * @since 2.0.6
+	 */
+	function cbxpoll_flash_key() {
+		return 'cbxpoll_flash_' . get_current_user_id();
+	}
+}
+
+if(!function_exists('cbxpoll_set_flash')){
+	/**
+	 * Set flash msg
+	 *
+	 * @param $type
+	 * @param array $messages
+	 * @param array $old
+	 *
+	 * @return void
+	 * @since 2.0.6
+	 */
+	function cbxpoll_set_flash( $type, array $messages, array $old = [] ) {
+		set_transient( cbxpoll_flash_key(), compact( 'type', 'messages', 'old' ), 5 * MINUTE_IN_SECONDS );
+	}
+}
+
+if(!function_exists('cbxpoll_get_flash')){
+	/**
+	 * Get flash msg
+	 *
+	 * @return array|mixed
+	 * @since 2.0.6
+	 */
+	function cbxpoll_get_flash() {
+		$flash = get_transient( cbxpoll_flash_key() );
+
+		if ( $flash ) {
+			delete_transient( cbxpoll_flash_key() ); // Show it only once.
+		}
+
+		return $flash ?: [ 'type' => '', 'messages' => [], 'old' => [] ];
+	}
+}

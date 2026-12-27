@@ -257,6 +257,153 @@ if ( ! defined( 'ABSPATH' ) ) {
         overflow: hidden;
     }
 
+    .component_status {
+    background-color: #e6e8ec;
+    color: #5d6776;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_unverified,
+    .component_status_departed {
+    background-color: #fff1f3;
+    color: #ff5e87;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_pending,
+    .component_status_hold,
+    .component_status_4 {
+    background-color: #e6e8ec;
+    color: #5d6776;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_published,
+    .component_status_publish,
+    .component_status_approved,
+    .component_status_confirmed,
+    .component_status_active,
+    .component_status_1 {
+    background-color: #ecfdf3;
+    color: #027a48;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_unpublished,
+    .component_status_cancel-request,
+    .component_status_unapproved,
+    .component_status_inactive,
+    .component_status_0 {
+    background-color: #f0f9ff;
+    color: #026aa2;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_expired,
+    .component_status_canceled,
+    .component_status_3 {
+    background-color: #ffe7e9;
+    color: #d43939;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_trashed {
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_flag,
+    .component_status_waiting {
+    background-color: #fde6d8;
+    color: #ac5a2b;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_suspended,
+    .component_status_2 {
+    background-color: #ffe7e9;
+    color: #d43939;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_public,
+    .component_status_seated {
+    background-color: #e5e3ff;
+    color: #6648fe;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_private {
+    background-color: #ffe7e9;
+    color: #d43939;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_resume.component_status_primary {
+    background-color: transparent;
+    color: #6648fe;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
+    .component_status_resume.component_status_secondary {
+    background-color: transparent;
+    color: #747681;
+    padding: 3px 15px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+    border-radius: 15px;
+    }
+
     /* Dark Mode Styles */
     @media (prefers-color-scheme: dark) {
         body {

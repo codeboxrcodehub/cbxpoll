@@ -13,7 +13,7 @@
 namespace Cbx\Poll;
 
 // If this file is called directly, abort.
-if ( ! defined('WPINC')) {
+if ( ! defined( 'WPINC' ) ) {
 	die;
 }
 
@@ -72,8 +72,8 @@ class CBXPollPublic {
 	/**
 	 * Initialize the class and set its properties.
 	 *
-	 * @param  string  $plugin_name  The name of the plugin.
-	 * @param  string  $version  The version of this plugin.
+	 * @param string $plugin_name The name of the plugin.
+	 * @param string $version The version of this plugin.
 	 *
 	 * @since    1.0.0
 	 *
@@ -138,7 +138,7 @@ class CBXPollPublic {
 	/**
 	 *  Add Text type poll result display method
 	 *
-	 * @param  array  $methods
+	 * @param array $methods
 	 *
 	 * @return array
 	 */
@@ -154,10 +154,10 @@ class CBXPollPublic {
 	/**
 	 * Display poll result as text method
 	 *
-	 * @param  int  $poll_id
-	 * @param  string  $reference
+	 * @param int $poll_id
+	 * @param string $reference
 	 *
-	 * @param  string  $poll_result
+	 * @param string $poll_result
 	 */
 	public function poll_display_methods_text_result( $poll_id, $reference = 'shortcode', $poll_result = [] ) {
 
@@ -234,6 +234,7 @@ class CBXPollPublic {
 
 		wp_register_style( 'awesome-notifications', $vendors_url_part . 'awesome-notifications/style.css', [], $ver );
 		wp_register_style( 'cbxpoll-public', $css_url_part . 'cbxpoll-public.css', [ 'awesome-notifications' ], $ver );
+		wp_register_style( 'cbxpoll-listing', $css_url_part . 'cbxpoll-listing.css', [], $ver );
 
 		wp_enqueue_style( 'awesome-notifications' );
 		wp_enqueue_style( 'cbxpoll-public' );
@@ -304,6 +305,8 @@ class CBXPollPublic {
 	 * @return string
 	 */
 	public static function cbxpolls_shortcode( $atts ) {
+		wp_enqueue_style( 'cbxpoll-listing' );
+
 		// normalize attribute keys, lowercase
 		$atts = array_change_key_case( (array) $atts, CASE_LOWER );
 
@@ -336,19 +339,18 @@ class CBXPollPublic {
 		$answer_grid_list = intval( $options['grid'] );
 
 
-		$user_id          = $options['user_id'];
-        if(is_string($user_id) && $user_id === 'current_user') {
-            $user_id = get_current_user_id();
-        }
-        else{
-            $user_id = absint($user_id);
-        }
+		$user_id = $options['user_id'];
+		if ( is_string( $user_id ) && $user_id === 'current_user' ) {
+			$user_id = get_current_user_id();
+		} else {
+			$user_id = absint( $user_id );
+		}
 
 
 		$content = '<div class="cbxpoll-listing-wrap">';
 		$content .= '<div class="cbxpoll-listing">';
 
-		$poll_list_output = PollHelper::poll_list( $user_id, $per_page, $current_page_number, $chart_type, $answer_grid_list, $description,'shortcode' );
+		$poll_list_output = PollHelper::poll_list( $user_id, $per_page, $current_page_number, $chart_type, $answer_grid_list, $description, 'shortcode' );
 
 
 		if ( intval( $poll_list_output['found'] ) ) {
@@ -386,15 +388,9 @@ class CBXPollPublic {
 	 * @throws Exception
 	 */
 	public function cbxpoll_shortcode( $atts ) {
-
 		// normalize attribute keys, lowercase
-		$atts = array_change_key_case( (array) $atts, CASE_LOWER );
-
-		//$setting_api = get_option('cbxpoll_global_settings');
-		$setting_api = new PollSettings();
-
-
-		//$global_result_chart_type = isset($setting_api['result_chart_type']) ? $setting_api['result_chart_type'] : 'text';
+		$atts                     = array_change_key_case( (array) $atts, CASE_LOWER );
+		$setting_api              = new PollSettings();
 		$global_result_chart_type = $setting_api->get_option( 'result_chart_type', 'cbxpoll_global_settings', 'text' );
 		$global_answer_grid_list  = $setting_api->get_option( 'answer_grid_list',
 			'cbxpoll_global_settings',
@@ -412,10 +408,7 @@ class CBXPollPublic {
 		$chart_type  = esc_attr( $options['chart_type'] );
 		$description = esc_attr( $options['description'] );
 		$grid        = intval( $options['grid'] );
-
-
-		$poll_ids = array_map( 'trim', explode( ',', $options['id'] ) );
-
+		$poll_ids    = array_map( 'trim', explode( ',', $options['id'] ) );
 
 		$output = '';
 		if ( is_array( $poll_ids ) && sizeof( $poll_ids ) > 0 ) {
@@ -427,7 +420,6 @@ class CBXPollPublic {
 					$description );
 			}
 		}
-
 
 		return $output;
 	}//end method cbxpoll_shortcode
@@ -611,7 +603,7 @@ class CBXPollPublic {
 		}
 
 		//$poll_content                   = get_post_meta( $poll_id, '_cbxpoll_content', true ); //poll content
-		$poll_never_expire              = absint( get_post_meta( $poll_id, '_cbxpoll_never_expire',true ) );                                                                                                                                                                                                                                                                                                                                                                                                                                                                     //poll never expire
+		$poll_never_expire              = absint( get_post_meta( $poll_id, '_cbxpoll_never_expire', true ) );                                                                                                                                                                                                                                                                                                                                                                                                                                                                     //poll never expire
 		$poll_show_result_before_expire = absint( get_post_meta( $poll_id, '_cbxpoll_show_result_before_expire', true ) );                                                                                                                                                                                                                                                                                                                                                                //poll never expire
 		//$poll_show_result_all           = get_post_meta($poll_id, '_cbxpoll_show_result_all', true); //show_result_all
 		$poll_result_chart_type = get_post_meta( $poll_id, '_cbxpoll_result_chart_type', true );                                                                                                                                                                                                                                                                                                                                                                                          //chart type
@@ -708,7 +700,7 @@ class CBXPollPublic {
 
 		$count = 0;
 
-		//for logged in user ip or cookie or ip-cookie should not be used, those option should be used for guest user
+		//for logged-in user ip or cookie or ip-cookie should not be used, those option should be used for guest user
 
 		if ( $log_method == 'cookie' ) {
 
@@ -753,8 +745,7 @@ class CBXPollPublic {
 		//check guest user if voted from same email before
 
 
-		$poll_result['poll_id'] = $poll_id;
-
+		$poll_result['poll_id']    = $poll_id;
 		$poll_result['chart_type'] = $poll_result_chart_type;
 
 		//already voted
@@ -778,7 +769,8 @@ class CBXPollPublic {
 			if ( $vote_id !== false ) {
 				//poll vote action
 				//update the post as at least on vote is done to restrict for sorting order and edit answer labels
-				do_action( 'cbxpoll_on_vote', $insertArray, $vote_id, $insertArray['published'] );
+				//do_action( 'cbxpoll_on_vote', $insertArray, $vote_id, $insertArray['published'] ); //this hook is moved to bottom as need to do some other operations
+
 
 			} else {
 
@@ -801,7 +793,9 @@ class CBXPollPublic {
 
 		$total_results = PollHelper::get_pollResult( $insertArray['poll_id'] );
 
-		$total_votes = count( $total_results );
+
+		//$total_votes = count( $total_results );
+		$total_votes = PollHelper::get_poll_vote_count( $poll_id );
 
 		$poll_result['total']       = $total_votes;
 		$poll_result['show_result'] = ''; //todo: need to check if user allowed to view result with all condition
@@ -820,10 +814,7 @@ class CBXPollPublic {
 				$user_ans                         = absint( $user_ans );
 				$old_val                          = isset( $poll_answers_weight[ $user_ans ] ) ? absint( $poll_answers_weight[ $user_ans ] ) : 0;
 				$poll_answers_weight[ $user_ans ] = ( $old_val + 1 );
-
 			}
-
-
 		}
 
 		$poll_result['answers_weight'] = $poll_answers_weight;
@@ -836,9 +827,7 @@ class CBXPollPublic {
 		$poll_result['weighted_label'] = $poll_weighted_labels;
 
 		//this will help to show vote result easily
-		update_post_meta( $poll_id,
-			'_cbxpoll_total_votes',
-			absint( $total_votes ) ); //can help for showing most voted poll //meta added
+		update_post_meta( $poll_id, '_cbxpoll_total_votes', absint( $total_votes ) ); //can help for showing most voted poll //meta added
 
 		$poll_result['text'] = esc_html__( 'Thanks for voting!', 'cbxpoll' );
 
@@ -846,13 +835,15 @@ class CBXPollPublic {
 
 		//at least a successful vote happen
 		//let's check if permission to see result >> as has vote capability to can see result
-		//let's check if has permission to see before expire
+		//let's check if it has permission to see before expire
 
 		if ( $poll_show_result_before_expire == 1 ) {
 			$poll_result['show_result'] = 1;
-			$poll_result['html']        = PollHelper:: show_single_poll_result( $poll_id, $reference, $chart_type );
+			$poll_result['html']        = PollHelper::show_single_poll_result( $poll_id, $reference, $chart_type );
 
 		}
+
+		do_action( 'cbxpoll_on_vote', $insertArray, $vote_id, $insertArray['published'] );
 
 		//echo wp_json_encode($poll_result);
 		//die();
@@ -883,7 +874,7 @@ class CBXPollPublic {
 	 * Initialize the widgets
 	 */
 	public function init_widgets() {
-		require_once CBXPOLL_ROOT_PATH . 'includes/Widgets/Classic/Single/CBXPollSingleClassicWidget.php';
+		require_once CBXPOLL_ROOT_PATH . 'includes/Widgets/Classic/SinglePoll/CBXPollSingleClassicWidget.php';
 
 
 		register_widget( 'CBXPollSingleClassicWidget' );
@@ -903,10 +894,11 @@ class CBXPollPublic {
 	public function init_elementor_widgets() {
 		//include the file
 		require_once CBXPOLL_ROOT_PATH . 'includes/Widgets/Elementor/SinglePoll/CBXPollSingleElementorWidget.php';
+		require_once CBXPOLL_ROOT_PATH . 'includes/Widgets/Elementor/PollListing/CBXPollListingElementorWidget.php';
 
 		//register the widget
 		\Elementor\Plugin::instance()->widgets_manager->register( new \CBXPollSingleElementorWidget() );
-
+		\Elementor\Plugin::instance()->widgets_manager->register( new \CBXPollListingElementorWidget() );
 	}//end method widgets_registered
 
 	/**
@@ -940,4 +932,20 @@ class CBXPollPublic {
 			//work in progress
 		}
 	}//end method admin_init_ajax_lang
+
+
+	/**
+	 * Init WPBakery Widgets
+	 *
+	 * @return void
+	 *
+	 * @since 2.0.6
+	 */
+	public function vc_before_init_actions() {
+		require_once CBXPOLL_ROOT_PATH . 'includes/Widgets/Vc/SinglePoll/CBXPollSingleVCWidget.php';
+		require_once CBXPOLL_ROOT_PATH . 'includes/Widgets/Vc/PollListing/CBXPollListingVCWidget.php';
+
+		new \CBXPollSingleVCWidget();
+		new \CBXPollListingVCWidget();
+	}//end method vc_before_init_actions
 }//end class CBXPollPublic

@@ -1,4 +1,13 @@
 == Changelog ==
+= 2.0.6 =
+* [updated] WordPress 7.2 compatibility
+* [added] Pro Addon V2.0.4 released
+* [new] Add WPBakery widget for single poll (Shortcode - cbxpoll  compatible)
+* [new] Add WPBakery widget for poll listing (Shortcode - cbxpolls compatible)
+* [new] Poll listing new Gutenberg block added
+* [new] Poll listing new Elementor widget added
+* [new] Admin Dashboard listing got a new stat section at top
+* [improved] Improved email templates
 
 = 2.0.5 =
 * Updated: WordPress 7.1 compatibility
@@ -28,7 +37,6 @@
 * [updated] Dashboard style improvement
 * [new] SVG icon added everywhere
 * [updated] Pro Addon V2.0.0 released
-
 
 = 1.2.11 =
 * [fixed] WordPress 6.4.1 compatible

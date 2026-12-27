@@ -18,7 +18,6 @@ use Cbx\Poll\PollSettings;
  * @author     codeboxr <info@codeboxr.com>
  */
 class CBXPollSingleClassicWidget extends WP_Widget {
-
 	/**
 	 *
 	 * Unique identifier for your widget.
@@ -67,8 +66,8 @@ class CBXPollSingleClassicWidget extends WP_Widget {
 	/**
 	 * Outputs the content of the widget.
 	 *
-	 * @param  array args  The array of form elements
-	 * @param  array instance The current instance of the widget
+	 * @param array args  The array of form elements
+	 * @param array instance The current instance of the widget
 	 */
 	public function widget( $args, $instance ) {
 		$setting_api = new PollSettings();
@@ -90,7 +89,7 @@ class CBXPollSingleClassicWidget extends WP_Widget {
 		$instance = apply_filters( 'cbxpollsinglewidget_widget', $instance );
 
 		$instance['poll_id']     = $poll_id = isset( $instance['poll_id'] ) ? absint( $instance['poll_id'] ) : 0; //in widget we will display single poll
-		$instance['chart_type']  = $chart_type = isset( $instance['chart_type'] ) ? sanitize_text_field( wp_unslash($instance['chart_type']) ) : 'text';
+		$instance['chart_type']  = $chart_type = isset( $instance['chart_type'] ) ? sanitize_text_field( wp_unslash( $instance['chart_type'] ) ) : 'text';
 		$instance['description'] = $description = isset( $instance['description'] ) ? absint( $instance['description'] ) : 0;
 		$instance['grid']        = $grid = isset( $instance['grid'] ) ? absint( $instance['grid'] ) : 0;
 
@@ -104,7 +103,7 @@ class CBXPollSingleClassicWidget extends WP_Widget {
 		extract( $instance );
 
 		if ( intval( $poll_id ) > 0 && ( false !== get_post_status( $poll_id ) ) ) {
-			$widget_string .= do_shortcode( '[cbxpoll id="' . $poll_id . '" reference="widget" description="' . $description . '" chart_type="' . $chart_type . '" grid="' . $grid . '"]' );
+			$widget_string .= do_shortcode( '[cbxpoll id="' . esc_attr($poll_id) . '" reference="widget" description="' . esc_attr($description) . '" chart_type="' . esc_attr($chart_type) . '" grid="' . esc_attr($grid) . '"]' );
 		} else {
 			$widget_string .= '<p class="cbxpoll-voted-info cbxpoll_missing">' . esc_html__( 'Poll id missing or poll doesn\'t exists',
 					'cbxpoll' ) . '</p>';
@@ -118,17 +117,17 @@ class CBXPollSingleClassicWidget extends WP_Widget {
 	/**
 	 * Processes the widget's options to be saved.
 	 *
-	 * @param  array  $new_instance
-	 * @param  array  $old_instance
+	 * @param array $new_instance
+	 * @param array $old_instance
 	 *
 	 * @return array|mixed|void
 	 */
 	public function update( $new_instance, $old_instance ) {
 		$instance = $old_instance;
 
-		$instance['title']       = sanitize_text_field( wp_unslash($new_instance['title']) );
+		$instance['title']       = sanitize_text_field( wp_unslash( $new_instance['title'] ) );
 		$instance['poll_id']     = absint( $new_instance['poll_id'] );
-		$instance['chart_type']  = sanitize_text_field( wp_unslash($new_instance['chart_type']) );
+		$instance['chart_type']  = sanitize_text_field( wp_unslash( $new_instance['chart_type'] ) );
 		$instance['description'] = absint( $new_instance['description'] );
 		$instance['grid']        = absint( $new_instance['grid'] );
 
@@ -138,19 +137,15 @@ class CBXPollSingleClassicWidget extends WP_Widget {
 	/**
 	 * Generates the administration form for the widget.
 	 *
-	 * @param  array instance The array of keys and values for the widget.
+	 * @param array instance The array of keys and values for the widget.
 	 */
 	public function form( $instance ) {
 		$fields = [
 			'title'       => esc_html__( 'CBXPoll Single Widget', 'cbxpoll' ),
 			'poll_id'     => 0,
-			//poll id,
 			'chart_type'  => 'text',
-			//chart type, leave empty to use from poll post setting
-			'description' => 0,
-			//show description, 1= show, 0 = hide, 2 = use from poll post setting, showing description in widget is  a mess
-			'grid'        => 0,
-			//display answer  as list = , as grid = 1, 2 = use from poll post setting
+			'description' => 0,//show description, 1= show, 0 = hide, 2 = use from poll post setting, showing description in widget is  a mess
+			'grid'        => 0,//display answer  as list = , as grid = 1, 2 = use from poll post setting
 		];
 
 		$fields = apply_filters( 'cbxpollsinglewidget_widget_form_fields', $fields );

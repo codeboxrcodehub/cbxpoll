@@ -1,2 +1,119 @@
+@use "sass:color"; // must be at the top of the file
+
 @import "misc/variable";
 @import "../../../../../cbxdesign/chota/variables";
+
+
+
+$app_primary_color:   #6648fe;
+$app_secondary_color: #747681;
+
+.cbxpoll-listing-wrap {
+  .cbxpoll-listing {}
+
+  .cbxpoll-listing-more {
+    display: block !important;
+    margin: 0 auto !important;
+    padding: 20px 0;
+    text-align: center !important;
+
+    a.cbxpoll-listing-trig {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-width: 200px;
+      min-height: 46px;
+      padding: 10px 28px;
+      box-sizing: border-box;
+      border: 1px solid rgba($app_primary_color, 0.25);
+      border-radius: 50px;
+      background: rgba($app_primary_color, 0.07);
+      box-shadow: none;
+      color: $app_primary_color;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.4;
+      text-decoration: none !important;
+      cursor: pointer;
+      transition: background-color 0.25s ease, border-color 0.25s ease,
+      color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+
+      // chevron
+      &::after {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border: solid currentColor;
+        border-width: 0 2px 2px 0;
+        transform: translateY(-2px) rotate(45deg);
+        transition: transform 0.25s ease;
+      }
+
+      &:hover,
+      &:focus-visible {
+        background: $app_primary_color;
+        border-color: $app_primary_color;
+        box-shadow: 0 8px 20px rgba($app_primary_color, 0.28);
+        color: #fff;
+        text-decoration: none !important;
+        transform: translateY(-2px);
+
+        &::after {
+          transform: translateY(0) rotate(45deg);
+        }
+      }
+
+      &:focus-visible {
+        outline: 3px solid rgba($app_primary_color, 0.4);
+        outline-offset: 3px;
+      }
+
+      &:active {
+        background: color.adjust($app_primary_color, $lightness: -8%);
+        box-shadow: 0 3px 8px rgba($app_primary_color, 0.25);
+        transform: translateY(0);
+      }
+      &.running {
+        &::after{
+          display: none;
+        }
+      }
+
+     /* &.running {
+        background: rgba($app_secondary_color, 0.08);
+        border-color: rgba($app_secondary_color, 0.25);
+        box-shadow: none;
+        color: $app_secondary_color;
+        cursor: wait;
+        pointer-events: none;
+        transform: none;
+
+        &::after {
+          width: 16px;
+          height: 16px;
+          border: 2px solid rgba($app_secondary_color, 0.3);
+          border-top-color: $app_primary_color;
+          border-radius: 50%;
+          animation: cbxpoll-spin 0.7s linear infinite;
+        }
+      }*/
+    }
+  }
+}
+
+@keyframes cbxpoll-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cbxpoll-listing-wrap .cbxpoll-listing-more a.cbxpoll-listing-trig {
+    transition: none;
+
+    &:hover,
+    &:focus-visible {
+      transform: none;
+    }
+  }
+}
